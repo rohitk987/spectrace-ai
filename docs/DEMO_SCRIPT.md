@@ -104,9 +104,9 @@ Use short overlays only where the UI needs emphasis:
 SpecTrace AI
 From scattered specs to trusted product truth.
 
-LIVE MVP: [TODO — add deployed prototype URL]
-GITHUB:   [TODO — add public repository URL]
-DECK:     [TODO — add project deck URL]
+LIVE MVP: https://spectrace-ai-industrial.goalie-soaking-2n.chatgpt.site
+GITHUB:   Pending public repository publication
+DECK:     docs/SpecTrace-AI-Submission-Deck.pptx
 ```
 
 ## Presenter fallback notes

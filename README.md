@@ -8,16 +8,26 @@ SpecTrace AI turns a thin product seed and scattered technical evidence into a n
 
 ## Submission links
 
-Replace every marked placeholder before submitting:
+The live MVP, organizer-template deck, and bundled demo are ready. Add the public repository URL after publication.
 
 | Deliverable | Link |
 | --- | --- |
-| Live working prototype | **[TODO — add deployed prototype URL]** |
-| Public GitHub repository | **[TODO — add public GitHub URL]** |
-| Demo video | **[TODO — add public or unlisted video URL]** |
-| Project deck (mandatory organizer template) | **[TODO — add final deck URL]** |
+| Live working prototype | **[Open SpecTrace AI](https://spectrace-ai-industrial.goalie-soaking-2n.chatgpt.site)** |
+| Public GitHub repository | **Pending — add the public repository URL after publication** |
+| Demo video | **[Watch or download the 90-second demo](docs/SpecTrace-AI-Demo.mp4)** |
+| Project deck (mandatory organizer template) | **[Download the submission deck](docs/SpecTrace-AI-Submission-Deck.pptx)** |
 
 Build the final deck from the organizer's [mandatory presentation template](https://docs.google.com/presentation/d/1J8l3nQIowqHNI5NC_cAtSn285CmKhOPSbMfLCjQvGU0/export/pptx); do not substitute a different slide theme.
+
+### Submission checklist
+
+- [x] Live, interactive MVP deployed.
+- [x] Core enrichment, evidence review, conflict resolution, and export flow demonstrated.
+- [x] Demo video recorded and included in the repository.
+- [x] Architecture, evaluation plan, and reproducible local setup documented.
+- [x] MIT license included.
+- [ ] Publish this source tree to a public GitHub repository and add its URL above.
+- [x] Export the final organizer-template deck and include it in the repository.
 
 ## The problem
 
@@ -147,16 +157,14 @@ The project uses modern web and cloud-ready technologies while mapping directly 
 
 ### Run locally
 
+Clone or download the repository, then run these commands from the project directory:
+
 ```bash
-git clone [TODO — add public GitHub clone URL]
-cd ai-powered-product-intelligence-for-industrial
 npm ci
 npm run dev
 ```
 
 Open the local URL printed by the development server.
-
-If the repository has not yet been published, run the final three commands inside this project directory instead of cloning it.
 
 ### Quality commands
 
@@ -208,9 +216,12 @@ Use the complete [90-second demo script](docs/DEMO_SCRIPT.md) and the organizer-
 │   └── layout.tsx               # Application metadata and root layout
 ├── docs/
 │   ├── ARCHITECTURE.md          # Current MVP and future production design
-│   └── DEMO_SCRIPT.md           # 90-second narration and shot list
+│   ├── DEMO_SCRIPT.md           # 90-second narration and shot list
+│   ├── SpecTrace-AI-Demo.mp4    # Submission-ready prototype walkthrough
+│   └── SpecTrace-AI-Submission-Deck.pptx
 ├── examples/
 │   └── sample-enriched-record.json
+├── LICENSE                      # MIT license
 ├── worker/index.ts              # Cloudflare-compatible application entry point
 ├── vite.config.ts               # vinext/Vite/Cloudflare configuration
 ├── package.json                 # Scripts, runtime version, and dependencies
@@ -229,4 +240,4 @@ Use the complete [90-second demo script](docs/DEMO_SCRIPT.md) and the organizer-
 
 ## License and data note
 
-**[TODO — choose and add a repository license before public submission.]** The product names, manufacturers, model numbers, source excerpts, and values in the demo are synthetic, curated prototype data intended to demonstrate the workflow; they should not be used for real equipment selection or safety decisions.
+This repository is released under the [MIT License](LICENSE). The product names, manufacturers, model numbers, source excerpts, and values in the demo are synthetic, curated prototype data intended to demonstrate the workflow; they should not be used for real equipment selection or safety decisions.
