@@ -14,7 +14,7 @@ The live MVP, public source repository, organizer-template deck, and bundled dem
 | --- | --- |
 | Live working prototype | **[Open SpecTrace AI](https://spectrace-ai-industrial.goalie-soaking-2n.chatgpt.site)** |
 | Public GitHub repository | **[github.com/rohitk987/spectrace-ai](https://github.com/rohitk987/spectrace-ai)** |
-| Demo video | **[Watch or download the 90-second demo](docs/SpecTrace-AI-Demo.mp4)** |
+| Demo video | **[Watch or download the 4K 90-second demo](docs/SpecTrace-AI-Demo.mp4)** |
 | Project deck (mandatory organizer template) | **[Download the submission deck](docs/SpecTrace-AI-Submission-Deck.pptx)** |
 
 Build the final deck from the organizer's [mandatory presentation template](https://docs.google.com/presentation/d/1J8l3nQIowqHNI5NC_cAtSn285CmKhOPSbMfLCjQvGU0/export/pptx); do not substitute a different slide theme.
@@ -219,7 +219,7 @@ Use the complete [90-second demo script](docs/DEMO_SCRIPT.md) and the organizer-
 ├── docs/
 │   ├── ARCHITECTURE.md          # Current MVP and future production design
 │   ├── DEMO_SCRIPT.md           # 90-second narration and shot list
-│   ├── SpecTrace-AI-Demo.mp4    # Submission-ready prototype walkthrough
+│   ├── SpecTrace-AI-Demo.mp4    # 4K submission-ready prototype walkthrough
 │   └── SpecTrace-AI-Submission-Deck.pptx
 ├── examples/
 │   └── sample-enriched-record.json
