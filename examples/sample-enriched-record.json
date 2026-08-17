@@ -1,0 +1,142 @@
+{
+  "record_id": "ST-AXM22-4-IE3",
+  "identity": {
+    "manufacturer": "Arcus Motion",
+    "model": "AXM-100L-4",
+    "sku": "AXM22-4-IE3",
+    "category": "Electric motor",
+    "taxonomy": "Motors › AC Motors › Three-Phase Induction Motors"
+  },
+  "readiness": {
+    "score": 82,
+    "state": "review_required",
+    "evidence_coverage_pct": 100
+  },
+  "attributes": {
+    "power": {
+      "value": "2.2 kW",
+      "status": "verified",
+      "confidence": 0.99,
+      "evidence": [
+        {
+          "source": "Manufacturer datasheet",
+          "locator": "p. 2 · Performance table"
+        }
+      ]
+    },
+    "voltage": {
+      "value": "400 / 690 V Δ/Y",
+      "status": "verified",
+      "confidence": 0.96,
+      "evidence": [
+        {
+          "source": "Manufacturer datasheet",
+          "locator": "p. 2 · Electrical data"
+        }
+      ]
+    },
+    "frequency": {
+      "value": "50 Hz",
+      "status": "verified",
+      "confidence": 0.98,
+      "evidence": [
+        {
+          "source": "Motor nameplate image",
+          "locator": "OCR line 4"
+        }
+      ]
+    },
+    "poles": {
+      "value": "4 poles",
+      "status": "verified",
+      "confidence": 0.97,
+      "evidence": [
+        {
+          "source": "Manufacturer datasheet",
+          "locator": "p. 1 · Ordering code"
+        }
+      ]
+    },
+    "speed": {
+      "value": "1,445 rpm",
+      "status": "verified",
+      "confidence": 0.98,
+      "evidence": [
+        {
+          "source": "Manufacturer datasheet",
+          "locator": "p. 2 · Performance table"
+        }
+      ]
+    },
+    "sync_speed": {
+      "value": "1,500 rpm",
+      "status": "derived",
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "source": "Validation engine",
+          "locator": "Rule MOTOR-004"
+        }
+      ]
+    },
+    "efficiency": {
+      "value": "IE3",
+      "status": "verified",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source": "Manufacturer datasheet",
+          "locator": "p. 1 · Header"
+        }
+      ]
+    },
+    "frame": {
+      "value": "100L",
+      "status": "verified",
+      "confidence": 0.97,
+      "evidence": [
+        {
+          "source": "Motor nameplate image",
+          "locator": "OCR line 1"
+        }
+      ]
+    },
+    "mounting": {
+      "value": "IM B3 foot mount",
+      "status": "verified",
+      "confidence": 0.91,
+      "evidence": [
+        {
+          "source": "2026 technical catalog",
+          "locator": "p. 48 · Dimensional table"
+        }
+      ]
+    },
+    "ip_rating": {
+      "value": "IP55",
+      "status": "conflict",
+      "confidence": 0.72,
+      "evidence": [
+        {
+          "source": "Manufacturer datasheet",
+          "locator": "p. 2 · Protection"
+        },
+        {
+          "source": "2023 distributor catalog",
+          "locator": "p. 118 · Specifications"
+        }
+      ]
+    }
+  },
+  "commerce": {
+    "title": "Arcus Motion AXM-100L-4 IE3 Three-Phase Motor, 2.2 kW, 4-Pole, IM B3",
+    "description": "Premium-efficiency three-phase induction motor for general industrial drives, with a 2.2 kW rated output, 400/690 V Δ/Y connection and durable foot-mounted IEC 100L frame.",
+    "bullets": [
+      "2.2 kW rated output with IE3 efficiency class",
+      "400/690 V Δ/Y, 50 Hz, 4-pole configuration",
+      "1,445 rpm rated speed; 1,500 rpm synchronous speed validated",
+      "IEC 100L frame with IM B3 foot mounting"
+    ]
+  },
+  "pipeline_version": "spectrace-demo-1.0"
+}
