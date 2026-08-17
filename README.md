@@ -8,12 +8,12 @@ SpecTrace AI turns a thin product seed and scattered technical evidence into a n
 
 ## Submission links
 
-The live MVP, organizer-template deck, and bundled demo are ready. Add the public repository URL after publication.
+The live MVP, public source repository, organizer-template deck, and bundled demo are ready.
 
 | Deliverable | Link |
 | --- | --- |
 | Live working prototype | **[Open SpecTrace AI](https://spectrace-ai-industrial.goalie-soaking-2n.chatgpt.site)** |
-| Public GitHub repository | **Pending — add the public repository URL after publication** |
+| Public GitHub repository | **[github.com/rohitk987/spectrace-ai](https://github.com/rohitk987/spectrace-ai)** |
 | Demo video | **[Watch or download the 90-second demo](docs/SpecTrace-AI-Demo.mp4)** |
 | Project deck (mandatory organizer template) | **[Download the submission deck](docs/SpecTrace-AI-Submission-Deck.pptx)** |
 
@@ -26,7 +26,7 @@ Build the final deck from the organizer's [mandatory presentation template](http
 - [x] Demo video recorded and included in the repository.
 - [x] Architecture, evaluation plan, and reproducible local setup documented.
 - [x] MIT license included.
-- [ ] Publish this source tree to a public GitHub repository and add its URL above.
+- [x] Publish this source tree to a public GitHub repository.
 - [x] Export the final organizer-template deck and include it in the repository.
 
 ## The problem
@@ -157,9 +157,11 @@ The project uses modern web and cloud-ready technologies while mapping directly 
 
 ### Run locally
 
-Clone or download the repository, then run these commands from the project directory:
+Clone the public repository, then run these commands:
 
 ```bash
+git clone https://github.com/rohitk987/spectrace-ai.git
+cd spectrace-ai
 npm ci
 npm run dev
 ```

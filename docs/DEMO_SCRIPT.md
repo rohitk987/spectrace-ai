@@ -105,7 +105,7 @@ SpecTrace AI
 From scattered specs to trusted product truth.
 
 LIVE MVP: https://spectrace-ai-industrial.goalie-soaking-2n.chatgpt.site
-GITHUB:   Pending public repository publication
+GITHUB:   https://github.com/rohitk987/spectrace-ai
 DECK:     docs/SpecTrace-AI-Submission-Deck.pptx
 ```
 
