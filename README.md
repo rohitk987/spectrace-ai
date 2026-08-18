@@ -14,7 +14,7 @@ The live MVP, public source repository, organizer-template deck, and bundled dem
 | --- | --- |
 | Live working prototype | **[Open SpecTrace AI](https://spectrace-ai-industrial.goalie-soaking-2n.chatgpt.site)** |
 | Public GitHub repository | **[github.com/rohitk987/spectrace-ai](https://github.com/rohitk987/spectrace-ai)** |
-| Demo video | **[Watch or download the 4K 90-second demo](docs/SpecTrace-AI-Demo.mp4)** |
+| Demo video | **[Watch or download the detailed 4K demo](docs/SpecTrace-AI-Demo.mp4)** |
 | Project deck (mandatory organizer template) | **[Download the submission deck](docs/SpecTrace-AI-Submission-Deck.pptx)** |
 
 Build the final deck from the organizer's [mandatory presentation template](https://docs.google.com/presentation/d/1J8l3nQIowqHNI5NC_cAtSn285CmKhOPSbMfLCjQvGU0/export/pptx); do not substitute a different slide theme.
@@ -206,7 +206,7 @@ For a concise submission video:
 5. Show the readiness transition and grounded commerce output.
 6. Export JSON to prove the result is system-ready.
 
-Use the complete [90-second demo script](docs/DEMO_SCRIPT.md) and the organizer-provided presentation template for the project deck.
+Use the complete [detailed two-minute demo script](docs/DEMO_SCRIPT.md) and the organizer-provided presentation template for the project deck.
 
 ## Project structure
 
@@ -218,7 +218,7 @@ Use the complete [90-second demo script](docs/DEMO_SCRIPT.md) and the organizer-
 │   └── layout.tsx               # Application metadata and root layout
 ├── docs/
 │   ├── ARCHITECTURE.md          # Current MVP and future production design
-│   ├── DEMO_SCRIPT.md           # 90-second narration and shot list
+│   ├── DEMO_SCRIPT.md           # Detailed narration and shot list
 │   ├── SpecTrace-AI-Demo.mp4    # 4K submission-ready prototype walkthrough
 │   └── SpecTrace-AI-Submission-Deck.pptx
 ├── examples/
